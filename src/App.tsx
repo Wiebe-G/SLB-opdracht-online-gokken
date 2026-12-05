@@ -1,12 +1,10 @@
-import TopBar from "./TopBar"
+import { RouterProvider } from "react-router-dom"
+import router from "./routes/index";
 
 function App() {
-
   return (
-    <div className="w-screen h-screen bg-black text-white">
-      <TopBar />
-      <div>adgagsg </div>
-    </div>
+    <RouterProvider router={router}>
+    </RouterProvider>
   )
 }
 
