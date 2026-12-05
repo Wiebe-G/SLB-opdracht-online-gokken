@@ -1,9 +1,12 @@
+import TopBar from "./TopBar"
+
 function App() {
 
   return (
-    <>
-      <h1 className="text-red-600">Test</h1>
-    </>
+    <div className="w-screen h-screen bg-black text-white">
+      <TopBar />
+      <div>adgagsg </div>
+    </div>
   )
 }
 
