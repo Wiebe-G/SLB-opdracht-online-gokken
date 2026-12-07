@@ -1,7 +1,9 @@
 export default function Home() {
     return (
         <>
-            <div>Home pagina</div>
+            <div className="h-[calc(100vh-60px)">
+                test
+            </div>
         </>
     )
 }
