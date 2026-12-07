@@ -1,7 +1,9 @@
 export default function Sources() {
-    return <>
-        <div>
-            Bronnen
-        </div>
-    </>
+    return (
+        <>
+            <div>
+                Bronnen
+            </div>
+        </>
+    )
 }

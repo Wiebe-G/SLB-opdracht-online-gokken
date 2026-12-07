@@ -1,5 +1,7 @@
 export default function Home() {
-    return <>
-        <div>Home pagina</div>
-    </>
+    return (
+        <>
+            <div>Home pagina</div>
+        </>
+    )
 }

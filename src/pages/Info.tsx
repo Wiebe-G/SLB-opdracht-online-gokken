@@ -1,5 +1,7 @@
 export default function Info() {
-    return <>
-        <div>Informatie pagina</div>
-    </>
+    return (
+        <>
+            <div>Informatie pagina</div>
+        </>
+    )
 }
