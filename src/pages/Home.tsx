@@ -6,10 +6,10 @@ export default function Home() {
             <div className="h-[calc(100vh-60px)]">
                 <div className="grid grid-cols-[1fr_5fr_1fr] h-full overflow-hidden">
                     <div></div>
-                    <div className="grid grid-rows-[2fr_4fr_2fr] border-2 border-sky-400 place-items-center rounded-2xl overflow-hidden">
+                    <div className="grid grid-rows-[2fr_4fr_2fr] place-items-center rounded-2xl overflow-hidden">
                         <div></div>
-                        <div className="grid grid-cols-2 p-2">
-                            <div className="bg-sky-300 rounded-xl p-4">
+                        <div className="grid grid-cols-2 p-2 bg-sky-300 rounded-xl">
+                            <div>
                                 <h1 className="text-center">Hoe online gokken je leven verpest</h1>
                                 <p>
                                     Sinds de legalisatie van online gokken in oktober 2021,
