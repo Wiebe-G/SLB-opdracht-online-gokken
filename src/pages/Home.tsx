@@ -1,4 +1,5 @@
-import gamba from "../assets/gamba.png"
+import HomeCard from "./components/HomeCard";
+
 
 export default function Home() {
     return (
@@ -9,23 +10,7 @@ export default function Home() {
                     <div className="grid grid-rows-[2fr_4fr_2fr] place-items-center rounded-2xl overflow-hidden">
                         <div></div>
                         <div className="grid grid-cols-2 p-2 bg-sky-300 rounded-xl">
-                            <div>
-                                <h1 className="text-center">Hoe online gokken je leven verpest</h1>
-                                <p>
-                                    Sinds de legalisatie van online gokken in oktober 2021,
-                                    zijn er steeds meer jongeren met gokschulden.
-                                    <br />
-                                    Op deze website ga ik drie dingen behandelen:
-                                    <ol>
-                                        <li>Hoe zit dat eigenlijk? </li>
-                                        <li>Hoe kun je voorkomen dat je zelf in schuldhulpverlening belandt?</li>
-                                        <li>En hoe kunnen we het oplossen?</li>
-                                    </ol>
-                                </p>
-                            </div>
-                            <div>
-                                <img src={gamba} alt="" className="p-4 rounded-4xl w-full" />
-                            </div>
+                            <HomeCard />
                         </div>
                         <div></div>
                     </div>
