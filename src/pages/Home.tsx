@@ -18,8 +18,8 @@ export default function Home() {
                                     Op deze website ga ik drie dingen behandelen:
                                     <ol>
                                         <li>Hoe zit dat eigenlijk? </li>
-                                        <li>Hoe kunnen we het oplossen?</li>
-                                        <li>En hoe kun je voorkomen dat je zelf in schuldhulpverlening belandt?</li>
+                                        <li>Hoe kun je voorkomen dat je zelf in schuldhulpverlening belandt?</li>
+                                        <li>En hoe kunnen we het oplossen?</li>
                                     </ol>
                                 </p>
                             </div>
