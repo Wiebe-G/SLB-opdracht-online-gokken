@@ -1,10 +1,11 @@
+import type { ReactElement } from "react";
 import Accordeon from "./components/Accordeon"
 
 export default function Info() {
 
-    let Child1 = HoeZitDitChild();
-    let Child2 = PreventionChild();
-    let Child3 = SolutionChild();
+    let Child1: ReactElement = HoeZitDitChild();
+    let Child2: ReactElement = PreventionChild();
+    let Child3: ReactElement = SolutionChild();
 
     return (
         <>
