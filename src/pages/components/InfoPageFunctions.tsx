@@ -52,7 +52,24 @@ export function PreventionChild() {
 export function SolutionChild() {
     return (
         <div>
-            test 3
+            <h1 className="font-bold">Hoe kunnen we dit oplossen?</h1>
+            <br />
+            <p>
+                Gokschulden zijn een sociaal probleem, waar een individu niet veel aan kan doen.
+                Maar dat betekent niet dat je er niks aan kan doen.
+
+                <br />
+                <br />
+
+                <h2 className="font-semibold">Wat kan je zelf doen?</h2>
+                Als je iemand kent met gokschulden, praat er over met die persoon.
+                Bied ze hulp aan, en probeer ze te begeleiden naar professionele schuldhulpverlening.
+
+                <br />
+                <br />
+
+                En als jij die persoon bent: je lokale gemeente kan je helpen met je schulden.
+            </p>
         </div>
     )
 }
