@@ -32,7 +32,19 @@ export function HoeZitDitChild() {
 export function PreventionChild() {
     return (
         <div>
-            test 2
+            <ol className="list-decimal">
+                <li>
+                    Dit klinkt misschien wat bot, maar gebruik je gezond verstand.
+                </li>
+                <li>
+                    Speel alleen met geld wat je kan missen
+                </li>
+                <li>
+                    Niet gokken. Dat is de beste manier om dit te voorkomen.
+                    <br />
+                    Als je al schulden hebt, kun je bij de gemeente om hulp vragen.
+                </li>
+            </ol>
         </div>
     )
 }
